@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 85" width="520" height="85">
+  <defs>
+    <linearGradient id="logoBgHeader" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1e1e" />
+      <stop offset="100%" stop-color="#0a0a0a" />
+    </linearGradient>
+    <linearGradient id="accentGradHeader" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d9252c" />
+      <stop offset="100%" stop-color="#96161b" />
+    </linearGradient>
+  </defs>
+
+  <!-- Left Ornamental Rule Line -->
+  <line x1="10" y1="36" x2="100" y2="36" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
+  <line x1="10" y1="40" x2="100" y2="40" stroke="currentColor" stroke-opacity="0.15" stroke-width="0.75" />
+  
+  <!-- Right Ornamental Rule Line -->
+  <line x1="420" y1="36" x2="510" y2="36" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
+  <line x1="420" y1="40" x2="510" y2="40" stroke="currentColor" stroke-opacity="0.15" stroke-width="0.75" />
+
+  <!-- Center Group -->
+  <g transform="translate(112, 5)">
+    <!-- Icon Mark Badge -->
+    <g transform="translate(0, 4)">
+      <rect width="52" height="52" rx="12" fill="url(#logoBgHeader)" />
+      <rect x="1.5" y="1.5" width="49" height="49" rx="10.5" fill="none" stroke="#b81d24" stroke-width="1.5" stroke-opacity="0.4" />
+      <text x="24" y="39" font-family="'Playfair Display', 'Georgia', serif" font-weight="900" font-size="34" fill="#ffffff" text-anchor="middle">N</text>
+      <circle cx="40" cy="12" r="5.5" fill="url(#accentGradHeader)" />
+      <circle cx="40" cy="12" r="2.2" fill="#ffffff" />
+    </g>
+    
+    <!-- Title and Tagline -->
+    <g transform="translate(68, 0)">
+      <text x="0" y="38" font-family="'Playfair Display', 'Georgia', serif" font-weight="900" font-size="36" fill="currentColor" letter-spacing="0.5">The NEWZ Portal</text>
+      <text x="0" y="56" font-family="'Outfit', 'Helvetica', sans-serif" font-weight="600" font-size="10.5" fill="#b81d24" letter-spacing="3">INDEPENDENT JOURNALISM • EST. 2026</text>
+    </g>
+  </g>
+</svg>
