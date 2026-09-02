@@ -39,7 +39,16 @@
   <div class="db-header-bar">
     <div class="container db-header-content">
       <button class="db-hamburger-btn" aria-label="Open Dashboard Menu"><i data-lucide="menu"></i></button>
-      <span class="db-header-logo">[NEWZ] Dashboard</span>
+      <a href="index.html" class="db-header-logo" aria-label="NEWZ Dashboard Homepage">
+        <svg class="brand-badge-icon" viewBox="0 0 100 100" width="28" height="28" aria-hidden="true">
+          <rect width="100" height="100" rx="22" fill="#111111"/>
+          <rect x="2" y="2" width="96" height="96" rx="20" fill="none" stroke="#b81d24" stroke-width="2.5" stroke-opacity="0.5"/>
+          <text x="46" y="74" font-family="'Playfair Display', Georgia, serif" font-weight="900" font-size="64" fill="#ffffff" text-anchor="middle">N</text>
+          <circle cx="78" cy="22" r="10" fill="#b81d24"/>
+          <circle cx="78" cy="22" r="4" fill="#ffffff"/>
+        </svg>
+        <span>NEWZ</span><span class="db-badge-label">Dashboard</span>
+      </a>
       <div style="width: 40px;"></div> <!-- visual spacer -->
     </div>
   </div>
@@ -54,7 +63,16 @@
         <!-- Sidebar Menu -->
         <aside class="db-sidebar">
           <div class="db-brand-header" style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: var(--weight-h1); text-transform: uppercase; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--color-border); text-align: center; width: 100%; display: flex; justify-content: center;">
-            <a href="index.html" class="navbar-logo">[NEWZ]</a>
+            <a href="index.html" class="navbar-logo" aria-label="NEWZ Homepage">
+              <svg class="brand-badge-icon" viewBox="0 0 100 100" width="34" height="34" aria-hidden="true">
+                <rect width="100" height="100" rx="22" fill="#111111"/>
+                <rect x="2" y="2" width="96" height="96" rx="20" fill="none" stroke="#b81d24" stroke-width="2.5" stroke-opacity="0.5"/>
+                <text x="46" y="74" font-family="'Playfair Display', Georgia, serif" font-weight="900" font-size="64" fill="#ffffff" text-anchor="middle">N</text>
+                <circle cx="78" cy="22" r="10" fill="#b81d24"/>
+                <circle cx="78" cy="22" r="4" fill="#ffffff"/>
+              </svg>
+              <span class="brand-text">NEWZ<span class="brand-dot">.</span></span>
+            </a>
           </div>
           <ul class="db-nav">
             <li><a href="#overview" class="db-nav-link active" data-tab="overview"><i data-lucide="layout-dashboard"></i> Overview</a></li>
