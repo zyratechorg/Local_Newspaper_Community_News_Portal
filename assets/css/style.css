@@ -520,7 +520,18 @@ a:hover .brand-badge-icon,
   margin-top: auto;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-border);
+}
+
+.drawer-actions .btn {
+  width: 100%;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 16px;
+  font-size: var(--size-btn);
+  border-radius: var(--border-radius);
 }
 
 .drawer-overlay {
@@ -1145,16 +1156,14 @@ input[type="date"] {
 
 input[type="date"]::-webkit-calendar-picker-indicator {
   cursor: pointer;
-  filter: invert(0.3);
-  opacity: 0.75;
+  filter: brightness(0) opacity(0.7);
   padding: 4px;
   border-radius: 4px;
   transition: opacity var(--transition-speed), filter var(--transition-speed), background-color var(--transition-speed);
 }
 
 input[type="date"]::-webkit-calendar-picker-indicator:hover {
-  opacity: 1;
-  filter: invert(0);
+  filter: brightness(0) opacity(1);
 }
 
 [data-theme="dark"] input[type="date"] {
@@ -1162,14 +1171,15 @@ input[type="date"]::-webkit-calendar-picker-indicator:hover {
 }
 
 [data-theme="dark"] input[type="date"]::-webkit-calendar-picker-indicator {
-  filter: invert(1) brightness(1.3);
-  opacity: 0.9;
+  filter: brightness(0) invert(1) !important;
+  opacity: 0.95 !important;
+  cursor: pointer;
 }
 
 [data-theme="dark"] input[type="date"]::-webkit-calendar-picker-indicator:hover {
-  opacity: 1;
-  filter: invert(1) brightness(1.6);
-  background-color: rgba(255, 255, 255, 0.1);
+  filter: brightness(0) invert(1) !important;
+  opacity: 1 !important;
+  background-color: rgba(255, 255, 255, 0.15);
 }
 
 /* Select Dropdown Styling & Dark Mode Icon Fix */
@@ -1637,8 +1647,16 @@ select.form-control {
     display: none; /* Hide horizontal link list */
   }
   
+  /* Hide theme toggle, RTL toggle, and login button from top header bar in tablet and mobile view */
+  .nav-actions > .rtl-toggle-btn,
+  .nav-actions > .theme-toggle-btn,
+  .nav-actions > .btn:not(.hamburger-btn),
+  .nav-actions > a {
+    display: none !important;
+  }
+
   .hamburger-btn {
-    display: flex; /* Show Hamburger */
+    display: flex !important; /* Show Hamburger */
   }
   
   .editorial-grid {
